@@ -73,6 +73,11 @@ public class RegexConstants {
         "^(https?:\\/\\/)([a-zA-Z0-9-]+\\.)+[a-zA-Z]{2,}(\\/[^\\s]*)?$";
 
     /**
+     * SQL 占位符正则（提取 MyBatis #{} 中的参数名，忽略 jdbcType 等配置）
+     */
+    public static final String SQL_PLACEHOLDER = "#\\{\\s*([^,}\\s]+)[^}]*\\}";
+
+    /**
      * HTTP HOST 正则
      * <p>
      * 域名、IPV4、IPV6
